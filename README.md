@@ -1,4 +1,4 @@
-# NAGRIK AI
+# SenseBox
 ### Civic Intelligence Platform
 *"The Smartest Government Officer That Never Sleeps"*
 
